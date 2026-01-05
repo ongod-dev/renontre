@@ -1,0 +1,191 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #f9fafb;
+  color: #111;
+}
+
+/* HEADER HERO */
+.hero {
+  height: 70vh;
+  background: url("../photo1.jpeg") center/cover no-repeat;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  z-index: 1;
+}
+
+/* Navigation shown above the hero image */
+.hero-nav {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 3;
+}
+
+.hero-nav .brand a {
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.hero-nav .menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.06);
+  font-weight: 600;
+}
+
+.hero-nav .menu a:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+@media (max-width: 520px) {
+  .hero-nav {
+    gap: 8px;
+    padding: 0 6px;
+  }
+  .hero-nav .menu a {
+    padding: 6px 8px;
+    font-size: 0.95rem;
+  }
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', "Segoe UI", Roboto, Arial, sans-serif;
+  margin: 0;
+  color: #f8f7f7;
+  letter-spacing: -0.2px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+}
+
+/* ABOUT / FONCTIONNEMENT */
+.about {
+  padding: 40px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.about h1 {
+  margin-bottom: 30px;
+  color: #ec4899;
+}
+.abou{
+  margin-bottom: 30px;
+  color: #ec4899;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.step {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.step h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* PROFILS */
+.profiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.profile-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.location {
+  color: #555;
+  font-size: 14px;
+}
+
+.desc {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.locked {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.btn {
+  display: block;
+  margin-top: 12px;
+  padding: 12px;
+  background: #25D366;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: white;
+}
+
+footer a {
+  color: #ec4899;
+  text-decoration: none;
+}
